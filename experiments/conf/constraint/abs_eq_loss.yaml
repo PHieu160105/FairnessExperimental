@@ -1,0 +1,6 @@
+import_name: abs_loss_equality
+
+type: one_vs_mean
+c_batch_size: 128
+bound: 0.005
+add_negative: False
